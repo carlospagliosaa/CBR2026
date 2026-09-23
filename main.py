@@ -2,10 +2,10 @@
 #from pybricks.parameters import Port
 
 
-#front_right_motor = Motor(Port.A)
-#front_left_motor = Motor(Port.B)
+#front_right_motor = Motor(Port.E)
+#front_left_motor = Motor(Port.D)
 #back_right_motor = Motor(Port.C)
-#back_left_motor = Motor(Port.D)
+#back_left_motor = Motor(Port.F)
 
 from pybricks.hubs import PrimeHub
 from pybricks.pupdevices import Motor
@@ -13,10 +13,10 @@ from pybricks.parameters import Port
 
 hub = PrimeHub()
 
-motor_A = Motor(Port.A)
-motor_B = Motor(Port.B)
+motor_A = Motor(Port.E)
+motor_B = Motor(Port.D)
 motor_C = Motor(Port.C)
-motor_D = Motor(Port.D)
+motor_D = Motor(Port.F)
 
 
 # Velocidade padrão
